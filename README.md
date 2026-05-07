@@ -72,7 +72,9 @@ Structured JSON Response
         ↓
 Frontend Dashboard UI
 
-⚙️ Features (MVP)
+---
+
+## ⚙️ Features (MVP)
 Paste email/message input
 AI classification in real time
 Structured JSON response
@@ -82,13 +84,13 @@ Basic error handling
 📦 API Endpoint
 POST /classify
 
-Request
+## Request
 
 {
   "message": "Please review the contract before tomorrow."
 }
 
-Response
+## Response
 
 {
   "priority": "High",
@@ -97,7 +99,8 @@ Response
   "action_required": true,
   "explanation": "Contains deadline and requires immediate attention."
 }
-🧪 Run locally
+---
+## 🧪 Run locally
 1. Clone repo
 git clone https://github.com/your-username/ai-email-classifier.git
 cd ai-email-classifier
@@ -109,7 +112,7 @@ source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 
-Backend:
+## Backend:
 
 http://localhost:8000
 3. Frontend
@@ -117,7 +120,7 @@ cd frontend
 npm install
 npm run dev
 
-Frontend:
+## Frontend:
 
 http://localhost:3000
 🔐 Environment Variables
@@ -133,17 +136,23 @@ User authentication
 History dashboard
 Chrome extension
 Mobile app
-💡 What I learned
+
+---
+
+## 💡 What I learned
 Full-stack AI system design
 FastAPI backend architecture
 Prompt engineering for structured outputs
 React dashboard UI
 API integration with LLMs
 Deployment workflow
-⚠️ Disclaimer
+
+## ⚠️ Disclaimer
 
 This is an MVP project for learning and portfolio purposes. AI output may not always be perfect.
 
-👨‍💻 Author
+---
+
+## 👨‍💻 Author
 
 Built by Abderrahim Bahraoui
