@@ -99,7 +99,9 @@ POST /classify
   "action_required": true,
   "explanation": "Contains deadline and requires immediate attention."
 }
+
 ---
+
 ## 🧪 Run locally
 1. Clone repo
 git clone https://github.com/your-username/ai-email-classifier.git
